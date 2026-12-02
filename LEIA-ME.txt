@@ -1,0 +1,25 @@
+PORTFÓLIO PESSOAL — RAFAEL RUGGERI
+
+Páginas HTML:
+- index.html — Início e apresentação
+- experiencias.html — Experiências profissionais
+- escolaridade.html — Formação acadêmica
+- cursos.html — Cursos e certificações
+- habilidades.html — Habilidades
+- projetos.html — Projetos e desenvolvimento
+
+Tecnologias:
+- HTML5
+- CSS complementar
+- Bootstrap 5 via CDN
+
+A foto de perfil está em assets/rafael.jpg e o estilo em assets/style.css.
+Para abrir: mantenha a pasta assets junto aos arquivos e abra index.html no navegador.
+É necessária conexão com a internet para carregar o Bootstrap pelo CDN.
+
+Informações atuais inseridas:
+- 38 anos
+- Autônomo — Técnico de Fibra Óptica (experiência atual)
+- Fatec de Jaú — Gestão da Tecnologia da Informação, 2º semestre cursando
+
+Revise os dados de contato antes de publicar ou compartilhar o site.
